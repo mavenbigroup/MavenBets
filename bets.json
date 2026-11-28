@@ -13,9 +13,11 @@
    "amount": 158,
    "payout": 150,
    "odds": "-105",
-   "outcome": null,
+   "outcome": "L",
    "tkt": "87021683",
-   "at": 1795827563243
+   "at": 1795827563243,
+   "gameId": "NCAAF:401856880",
+   "final": "WVU 28–UTAH 52"
   },
   {
    "id": "k_87021682",
@@ -30,9 +32,11 @@
    "amount": 158,
    "payout": 150,
    "odds": "-105",
-   "outcome": null,
+   "outcome": "W",
    "tkt": "87021682",
-   "at": 1795827563243
+   "at": 1795827563243,
+   "gameId": "NCAAF:401858544",
+   "final": "MINN 5–WIS 28"
   },
   {
    "id": "k_87021681",
@@ -47,9 +51,11 @@
    "amount": 158,
    "payout": 150,
    "odds": "-105",
-   "outcome": null,
+   "outcome": "P",
    "tkt": "87021681",
-   "at": 1795827563243
+   "at": 1795827563243,
+   "gameId": "NCAAF:401856756",
+   "final": "TEX 16–TA&M 6"
   },
   {
    "who": "Al",
@@ -4734,5 +4740,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-11-28T00:59:23.539Z"
+ "updated": "2026-11-28T13:50:53.527Z"
 }
