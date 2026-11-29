@@ -1,6 +1,54 @@
 {
  "bets": [
   {
+   "id": "k_87077704",
+   "who": "Steve",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 12,
+   "matchup": "Titans @ Jaguars",
+   "pick": "Over",
+   "spread": "47",
+   "amount": 55,
+   "payout": 50,
+   "odds": "-110",
+   "outcome": null,
+   "tkt": "87077704",
+   "at": 1795975675505
+  },
+  {
+   "id": "k_87077063",
+   "who": "Steve",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 12,
+   "matchup": "Giants",
+   "pick": "Giants",
+   "spread": "-4",
+   "amount": 105,
+   "payout": 100,
+   "odds": "-105",
+   "outcome": null,
+   "tkt": "87077063",
+   "at": 1795975675504
+  },
+  {
+   "id": "k_87075687",
+   "who": "Steve",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 12,
+   "matchup": "Giants",
+   "pick": "Giants",
+   "spread": "-4",
+   "amount": 315,
+   "payout": 300,
+   "odds": "-105",
+   "outcome": null,
+   "tkt": "87075687",
+   "at": 1795975675504
+  },
+  {
    "id": "k_87036163",
    "who": "Steve",
    "book": "Computer",
@@ -4854,5 +4902,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-11-29T18:07:20.442Z"
+ "updated": "2026-11-29T18:07:55.784Z"
 }
