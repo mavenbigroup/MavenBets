@@ -51,9 +51,11 @@
    "amount": 55,
    "payout": 50,
    "odds": "-110",
-   "outcome": null,
+   "outcome": "L",
    "tkt": "87036161",
-   "at": 1795884983844
+   "at": 1795884983844,
+   "manual": true,
+   "final": "28-47"
   },
   {
    "id": "k_87036160",
@@ -4852,5 +4854,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-11-29T16:56:35.262Z"
+ "updated": "2026-11-29T18:07:20.442Z"
 }
