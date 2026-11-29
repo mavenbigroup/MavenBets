@@ -13,9 +13,11 @@
    "amount": 180,
    "payout": 150,
    "odds": "-120",
-   "outcome": null,
+   "outcome": "L",
    "tkt": "87036163",
-   "at": 1795884983844
+   "at": 1795884983844,
+   "gameId": "NCAAF:401856757",
+   "final": "AUB 30–ALA 23"
   },
   {
    "id": "k_87036162",
@@ -30,9 +32,11 @@
    "amount": 220,
    "payout": 200,
    "odds": "-110",
-   "outcome": null,
+   "outcome": "L",
    "tkt": "87036162",
-   "at": 1795884983844
+   "at": 1795884983844,
+   "gameId": "NCAAF:401856763",
+   "final": "OU 34–MIZ 31"
   },
   {
    "id": "k_87036161",
@@ -64,9 +68,11 @@
    "amount": 200,
    "payout": 200,
    "odds": "+100",
-   "outcome": null,
+   "outcome": "L",
    "tkt": "87036160",
-   "at": 1795884983844
+   "at": 1795884983844,
+   "gameId": "NCAAF:401856874",
+   "final": "BAY 27–HOU 30"
   },
   {
    "id": "k_87035743",
@@ -81,9 +87,11 @@
    "amount": 110,
    "payout": 100,
    "odds": "-110",
-   "outcome": null,
+   "outcome": "L",
    "tkt": "87035743",
-   "at": 1795884983844
+   "at": 1795884983844,
+   "gameId": "NCAAF:401856761",
+   "final": "LOU 21–UK 24"
   },
   {
    "id": "k_87035742",
@@ -98,9 +106,11 @@
    "amount": 165,
    "payout": 150,
    "odds": "-110",
-   "outcome": null,
+   "outcome": "W",
    "tkt": "87035742",
-   "at": 1795884983843
+   "at": 1795884983843,
+   "gameId": "NCAAF:401858314",
+   "final": "ND 52–SYR 17"
   },
   {
    "id": "k_87021683",
@@ -4842,5 +4852,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-11-28T16:56:24.158Z"
+ "updated": "2026-11-29T16:56:35.262Z"
 }
