@@ -1,6 +1,36 @@
 {
  "bets": [
   {
+   "who": "Al",
+   "book": "Max",
+   "lg": "NFL",
+   "week": 12,
+   "matchup": "Ravens @ Texans",
+   "pick": "Texans",
+   "spread": "-6.5",
+   "amount": 44,
+   "payout": 40,
+   "odds": "44/40",
+   "id": "mx25kc7j72j91",
+   "outcome": null,
+   "at": 1795975706575
+  },
+  {
+   "who": "Al",
+   "book": "Max",
+   "lg": "NFL",
+   "week": 12,
+   "matchup": "Falcons @ Vikings",
+   "pick": "Vikings",
+   "spread": "-6.5",
+   "amount": 44,
+   "payout": 40,
+   "odds": "44/40",
+   "id": "mx25kc7jxs4s0",
+   "outcome": null,
+   "at": 1795975706574
+  },
+  {
    "id": "k_87077704",
    "who": "Steve",
    "book": "Computer",
@@ -4902,5 +4932,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-11-29T18:07:55.784Z"
+ "updated": "2026-11-29T18:08:27.254Z"
 }
