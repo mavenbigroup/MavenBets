@@ -1,6 +1,38 @@
 {
  "bets": [
   {
+   "id": "k_87087911",
+   "who": "Steve",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 12,
+   "matchup": "Commanders",
+   "pick": "Commanders",
+   "spread": "-6.5",
+   "amount": 284,
+   "payout": 270,
+   "odds": "-105",
+   "outcome": null,
+   "tkt": "87087911",
+   "at": 1796579301196
+  },
+  {
+   "id": "k_87087458",
+   "who": "Steve",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 12,
+   "matchup": "Seahawks",
+   "pick": "Seahawks",
+   "spread": "-1",
+   "amount": 196,
+   "payout": 170,
+   "odds": "-115",
+   "outcome": null,
+   "tkt": "87087458",
+   "at": 1796579301196
+  },
+  {
    "who": "Al",
    "book": "Max",
    "lg": "NFL",
@@ -4942,5 +4974,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-11-29T22:25:19.454Z"
+ "updated": "2026-12-06T17:48:21.671Z"
 }
