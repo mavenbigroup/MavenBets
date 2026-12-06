@@ -1,6 +1,21 @@
 {
  "bets": [
   {
+   "id": "mxc4y6ns54cu",
+   "who": "Al",
+   "book": "Max",
+   "lg": "NFL",
+   "week": 13,
+   "matchup": "Lions @ Falcons",
+   "pick": "Lions",
+   "spread": "-6.5",
+   "amount": 44,
+   "payout": 40,
+   "odds": "11/10",
+   "outcome": null,
+   "at": 1796579334712
+  },
+  {
    "id": "k_87087911",
    "who": "Steve",
    "book": "Computer",
@@ -4978,5 +4993,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-06T17:48:23.969Z"
+ "updated": "2026-12-06T17:48:55.031Z"
 }
