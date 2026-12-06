@@ -1,6 +1,21 @@
 {
  "bets": [
   {
+   "id": "mxc4ykhwu5ju",
+   "who": "Al",
+   "book": "Max",
+   "lg": "NFL",
+   "week": 13,
+   "matchup": "Jaguars @ Bears",
+   "pick": "Jaguars",
+   "spread": "+3",
+   "amount": 44,
+   "payout": 40,
+   "odds": "11/10",
+   "outcome": null,
+   "at": 1796579352644
+  },
+  {
    "id": "k_87109819",
    "who": "Steve",
    "book": "Computer",
@@ -5106,5 +5121,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-06T17:48:57.287Z"
+ "updated": "2026-12-06T17:49:13.139Z"
 }
