@@ -1,6 +1,38 @@
 {
  "bets": [
   {
+   "id": "k_87215608",
+   "who": "Steve",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 13,
+   "matchup": "Packers",
+   "pick": "Packers",
+   "spread": "-6.5",
+   "amount": 284,
+   "payout": 270,
+   "odds": "-105",
+   "outcome": null,
+   "tkt": "87215608",
+   "at": 1796582301504
+  },
+  {
+   "id": "k_87215607",
+   "who": "Steve",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 13,
+   "matchup": "Chargers @ Buccaneers",
+   "pick": "Under",
+   "spread": "41.5",
+   "amount": 53,
+   "payout": 50,
+   "odds": "-105",
+   "outcome": null,
+   "tkt": "87215607",
+   "at": 1796582301504
+  },
+  {
    "id": "mxc4ylk6stmk",
    "who": "Al",
    "book": "Max",
@@ -5136,5 +5168,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-06T17:49:15.119Z"
+ "updated": "2026-12-06T18:38:21.909Z"
 }
