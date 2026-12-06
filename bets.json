@@ -1,6 +1,38 @@
 {
  "bets": [
   {
+   "id": "k_87223148",
+   "who": "Steve",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 13,
+   "matchup": "Vikings",
+   "pick": "Vikings",
+   "spread": "-7",
+   "amount": 230,
+   "payout": 230,
+   "odds": "+100",
+   "outcome": null,
+   "tkt": "87223148",
+   "at": 1796593153266
+  },
+  {
+   "id": "k_87223147",
+   "who": "Steve",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 13,
+   "matchup": "Broncos",
+   "pick": "Broncos",
+   "spread": "-17",
+   "amount": 275,
+   "payout": 250,
+   "odds": "-110",
+   "outcome": null,
+   "tkt": "87223147",
+   "at": 1796593153266
+  },
+  {
    "id": "k_87215608",
    "who": "Steve",
    "book": "Computer",
@@ -5161,5 +5193,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-06T21:38:39.685Z"
+ "updated": "2026-12-06T21:39:13.592Z"
 }
