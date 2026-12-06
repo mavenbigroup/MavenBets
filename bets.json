@@ -12,9 +12,11 @@
    "amount": 284,
    "payout": 270,
    "odds": "-105",
-   "outcome": null,
+   "outcome": "W",
    "tkt": "87087911",
-   "at": 1796579301196
+   "at": 1796579301196,
+   "gameId": "NFL:401873092",
+   "final": "WSH 27–ARI 17"
   },
   {
    "id": "k_87087458",
@@ -28,9 +30,11 @@
    "amount": 196,
    "payout": 170,
    "odds": "-115",
-   "outcome": null,
+   "outcome": "L",
    "tkt": "87087458",
-   "at": 1796579301196
+   "at": 1796579301196,
+   "gameId": "NFL:401873091",
+   "final": "SEA 17–SF 20"
   },
   {
    "who": "Al",
@@ -4974,5 +4978,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-06T17:48:21.671Z"
+ "updated": "2026-12-06T17:48:23.969Z"
 }
