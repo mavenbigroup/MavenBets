@@ -12,9 +12,11 @@
    "amount": 230,
    "payout": 230,
    "odds": "+100",
-   "outcome": null,
+   "outcome": "W",
    "tkt": "87223148",
-   "at": 1796593153266
+   "at": 1796593153266,
+   "gameId": "NFL:401873106",
+   "final": "CAR 17–MIN 30"
   },
   {
    "id": "k_87223147",
@@ -28,9 +30,11 @@
    "amount": 275,
    "payout": 250,
    "odds": "-110",
-   "outcome": null,
+   "outcome": "W",
    "tkt": "87223147",
-   "at": 1796593153266
+   "at": 1796593153266,
+   "gameId": "NFL:401873103",
+   "final": "MIA 10–DEN 41"
   },
   {
    "id": "k_87215608",
@@ -5193,5 +5197,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-06T21:39:13.592Z"
+ "updated": "2026-12-07T02:46:50.479Z"
 }
