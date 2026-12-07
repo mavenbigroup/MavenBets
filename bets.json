@@ -1,6 +1,21 @@
 {
  "bets": [
   {
+   "who": "Al",
+   "book": "Max",
+   "lg": "NFL",
+   "week": 13,
+   "matchup": "Texans @ Steelers",
+   "pick": "Steelers",
+   "spread": "+2.5",
+   "amount": 44,
+   "payout": 40,
+   "odds": "44/40",
+   "id": "mxdhiqwibe9m0",
+   "outcome": null,
+   "at": 1796660915634
+  },
+  {
    "id": "k_87232958",
    "who": "Steve",
    "book": "Computer",
@@ -5215,5 +5230,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-07T16:27:59.813Z"
+ "updated": "2026-12-07T16:28:36.095Z"
 }
