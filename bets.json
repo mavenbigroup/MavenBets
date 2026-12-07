@@ -1,6 +1,22 @@
 {
  "bets": [
   {
+   "id": "k_87232958",
+   "who": "Steve",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 13,
+   "matchup": "Steelers",
+   "pick": "Steelers",
+   "spread": "+2",
+   "amount": 121,
+   "payout": 110,
+   "odds": "-110",
+   "outcome": null,
+   "tkt": "87232958",
+   "at": 1796611792715
+  },
+  {
    "id": "k_87223148",
    "who": "Steve",
    "book": "Computer",
@@ -5197,5 +5213,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-07T02:46:50.479Z"
+ "updated": "2026-12-07T02:49:52.984Z"
 }
