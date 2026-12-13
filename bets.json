@@ -1,6 +1,21 @@
 {
  "bets": [
   {
+   "id": "mxm4ydnpt3nl",
+   "who": "Al",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 14,
+   "matchup": "Bears @ Dolphins",
+   "pick": "Dolphins",
+   "spread": "+16.5",
+   "amount": 44,
+   "payout": 40,
+   "odds": "-110",
+   "outcome": null,
+   "at": 1797184005542
+  },
+  {
    "id": "k_87246337",
    "who": "Steve",
    "book": "Computer",
@@ -5268,5 +5283,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-13T17:45:53.965Z"
+ "updated": "2026-12-13T17:46:46.060Z"
 }
