@@ -1,6 +1,42 @@
 {
  "bets": [
   {
+   "id": "k_87246337",
+   "who": "Steve",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 13,
+   "matchup": "Cowboys @ Seahawks",
+   "pick": "Under",
+   "spread": "51",
+   "amount": 330,
+   "payout": 300,
+   "odds": "-110",
+   "outcome": "W",
+   "manual": true,
+   "tkt": "87246337",
+   "final": "10-36",
+   "at": 1797183953637
+  },
+  {
+   "id": "k_87279963",
+   "who": "Steve",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 14,
+   "matchup": "Vikings",
+   "pick": "Vikings",
+   "spread": "-4.5",
+   "amount": 275,
+   "payout": 250,
+   "odds": "-110",
+   "outcome": "L",
+   "manual": true,
+   "tkt": "87279963",
+   "final": "10-9",
+   "at": 1797183953637
+  },
+  {
    "who": "Al",
    "book": "Max",
    "lg": "NFL",
@@ -5232,5 +5268,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-13T17:45:19.527Z"
+ "updated": "2026-12-13T17:45:53.965Z"
 }
