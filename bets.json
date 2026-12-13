@@ -1,6 +1,22 @@
 {
  "bets": [
   {
+   "id": "k_87333374",
+   "who": "Steve",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 14,
+   "matchup": "Broncos",
+   "pick": "Broncos",
+   "spread": "-3",
+   "amount": 315,
+   "payout": 300,
+   "odds": "-105",
+   "outcome": null,
+   "tkt": "87333374",
+   "at": 1797191693374
+  },
+  {
    "id": "mxm4yw5zxvlg",
    "who": "Al",
    "book": "Computer",
@@ -5298,5 +5314,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-13T17:47:10.135Z"
+ "updated": "2026-12-13T19:54:53.669Z"
 }
