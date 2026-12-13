@@ -1,6 +1,21 @@
 {
  "bets": [
   {
+   "id": "mxm4yw5zxvlg",
+   "who": "Al",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 14,
+   "matchup": "Colts @ Eagles",
+   "pick": "Eagles",
+   "spread": "-3",
+   "amount": 42,
+   "payout": 40,
+   "odds": "-105",
+   "outcome": null,
+   "at": 1797184029527
+  },
+  {
    "id": "mxm4ydnpt3nl",
    "who": "Al",
    "book": "Computer",
@@ -5283,5 +5298,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-13T17:46:46.060Z"
+ "updated": "2026-12-13T17:47:10.135Z"
 }
