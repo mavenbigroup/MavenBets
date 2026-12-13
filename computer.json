@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:07:55.996Z",
+ "updated": "2026-12-13T19:55:21.119Z",
  "book": "Computer",
  "site": "king23.ag",
  "figures": {
@@ -77,14 +77,14 @@
    "awaySpreadOdds": -120,
    "total": 51.5,
    "overOdds": -115,
-   "awayML": -150,
+   "awayML": -155,
    "home": "GB PACKERS",
    "homeRot": 130,
    "time": "8:20 PM",
    "homeSpread": 2.5,
    "homeSpreadOdds": 100,
    "underOdds": -105,
-   "homeML": 130
+   "homeML": 135
   },
   {
    "lg": "NFL",
@@ -814,16 +814,16 @@
    "awayRot": 537,
    "date": "2026-12-13",
    "awaySpread": -8,
-   "awaySpreadOdds": -115,
-   "total": 213.5,
-   "overOdds": -115,
+   "awaySpreadOdds": -110,
+   "total": 214.5,
+   "overOdds": -110,
    "awayML": -295,
    "home": "BKN NETS",
    "homeRot": 538,
    "time": "3:10 PM",
    "homeSpread": 8,
-   "homeSpreadOdds": -105,
-   "underOdds": -105,
+   "homeSpreadOdds": -110,
+   "underOdds": -110,
    "homeML": 235
   },
   {
@@ -833,17 +833,17 @@
    "awayRot": 539,
    "date": "2026-12-13",
    "awaySpread": 4,
-   "awaySpreadOdds": -110,
-   "total": 221.5,
+   "awaySpreadOdds": -115,
+   "total": 222,
    "overOdds": -115,
-   "awayML": 150,
+   "awayML": 140,
    "home": "OKC THUNDER",
    "homeRot": 540,
    "time": "3:40 PM",
    "homeSpread": -4,
-   "homeSpreadOdds": -110,
+   "homeSpreadOdds": -105,
    "underOdds": -105,
-   "homeML": -170
+   "homeML": -160
   },
   {
    "lg": "NBA",
@@ -948,7 +948,7 @@
    "date": "2026-12-13",
    "awaySpread": 11,
    "awaySpreadOdds": -115,
-   "total": 144,
+   "total": 144.5,
    "overOdds": -115,
    "awayML": 450,
    "home": "HOUSTON",
@@ -1059,14 +1059,14 @@
    "awayRot": 763,
    "date": "2026-12-13",
    "awaySpread": 31.5,
-   "awaySpreadOdds": -105,
+   "awaySpreadOdds": -110,
    "total": 132.5,
    "overOdds": -110,
    "home": "IOWA",
    "homeRot": 764,
    "time": "6:00 PM",
    "homeSpread": -31.5,
-   "homeSpreadOdds": -115,
+   "homeSpreadOdds": -110,
    "underOdds": -110
   },
   {
@@ -1098,14 +1098,14 @@
    "awaySpreadOdds": -220,
    "total": 6,
    "overOdds": -110,
-   "awayML": 107,
+   "awayML": 106,
    "home": "NY RANGERS",
    "homeRot": 4,
    "time": "6:07 PM",
    "homeSpread": -1.5,
    "homeSpreadOdds": 180,
    "underOdds": -110,
-   "homeML": -127
+   "homeML": -126
   },
   {
    "lg": "NHL",
@@ -1114,17 +1114,17 @@
    "awayRot": 5,
    "date": "2026-12-13",
    "awaySpread": 1.5,
-   "awaySpreadOdds": -215,
+   "awaySpreadOdds": -210,
    "total": 7,
    "overOdds": 110,
-   "awayML": 107,
+   "awayML": 112,
    "home": "TOR MAPLE LEAFS",
    "homeRot": 6,
    "time": "7:07 PM",
    "homeSpread": -1.5,
-   "homeSpreadOdds": 175,
+   "homeSpreadOdds": 170,
    "underOdds": -130,
-   "homeML": -127
+   "homeML": -132
   },
   {
    "lg": "NHL",
@@ -1136,14 +1136,14 @@
    "awaySpreadOdds": 200,
    "total": 6,
    "overOdds": -115,
-   "awayML": -121,
+   "awayML": -122,
    "home": "STL BLUES",
    "homeRot": 8,
    "time": "8:07 PM",
    "homeSpread": 1.5,
    "homeSpreadOdds": -240,
    "underOdds": -105,
-   "homeML": 101
+   "homeML": 102
   }
  ],
  "open": [
