@@ -12,8 +12,10 @@
    "payout": 40,
    "odds": "44/40",
    "id": "mxdhiqwibe9m0",
-   "outcome": null,
-   "at": 1796660915634
+   "outcome": "W",
+   "at": 1796660915634,
+   "gameId": "NFL:401873107",
+   "final": "HOU 10–PIT 13"
   },
   {
    "id": "k_87232958",
@@ -5230,5 +5232,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-07T16:28:36.095Z"
+ "updated": "2026-12-13T17:45:19.527Z"
 }
