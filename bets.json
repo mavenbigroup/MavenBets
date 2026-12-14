@@ -12,9 +12,11 @@
    "amount": 315,
    "payout": 300,
    "odds": "-105",
-   "outcome": null,
+   "outcome": "L",
    "tkt": "87333374",
-   "at": 1797191693374
+   "at": 1797191693374,
+   "gameId": "NFL:401873112",
+   "final": "DEN 24–NYJ 22"
   },
   {
    "id": "mxm4yw5zxvlg",
@@ -28,8 +30,10 @@
    "amount": 42,
    "payout": 40,
    "odds": "-105",
-   "outcome": null,
-   "at": 1797184029527
+   "outcome": "L",
+   "at": 1797184029527,
+   "gameId": "NFL:401873114",
+   "final": "IND 27–PHI 0"
   },
   {
    "id": "mxm4ydnpt3nl",
@@ -43,8 +47,10 @@
    "amount": 44,
    "payout": 40,
    "odds": "-110",
-   "outcome": null,
-   "at": 1797184005542
+   "outcome": "W",
+   "at": 1797184005542,
+   "gameId": "NFL:401873111",
+   "final": "CHI 29–MIA 23"
   },
   {
    "id": "k_87246337",
@@ -5314,5 +5320,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-13T19:54:53.669Z"
+ "updated": "2026-12-14T00:22:02.764Z"
 }
