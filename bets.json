@@ -1,6 +1,58 @@
 {
  "bets": [
   {
+   "id": "k_87342374",
+   "who": "Steve",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 14,
+   "matchup": "Seahawks",
+   "pick": "Seahawks",
+   "spread": "-9.5",
+   "amount": 308,
+   "payout": 280,
+   "odds": "-110",
+   "outcome": null,
+   "tkt": "87342374",
+   "at": 1797282664521
+  },
+  {
+   "id": "k_87340062",
+   "who": "Steve",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 14,
+   "matchup": "Raiders",
+   "pick": "Raiders",
+   "spread": "-3",
+   "amount": 22,
+   "payout": 20,
+   "odds": "-110",
+   "outcome": "L",
+   "manual": true,
+   "tkt": "87340062",
+   "final": "41-18",
+   "at": 1797282664521
+  },
+  {
+   "id": "k_87340063",
+   "who": "Steve",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 14,
+   "matchup": "Chargers @ Raiders",
+   "pick": "Under",
+   "spread": "43.5",
+   "amount": 330,
+   "payout": 300,
+   "odds": "-110",
+   "outcome": "L",
+   "manual": true,
+   "tkt": "87340063",
+   "final": "41-18",
+   "at": 1797282664521
+  },
+  {
    "id": "k_87333374",
    "who": "Steve",
    "book": "Computer",
@@ -5320,5 +5372,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-14T00:22:02.764Z"
+ "updated": "2026-12-14T21:11:05.024Z"
 }
