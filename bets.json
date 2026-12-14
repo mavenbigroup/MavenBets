@@ -12,9 +12,11 @@
    "amount": 308,
    "payout": 280,
    "odds": "-110",
-   "outcome": null,
+   "outcome": "W",
    "tkt": "87342374",
-   "at": 1797282664521
+   "at": 1797282664521,
+   "gameId": "NFL:401873121",
+   "final": "NYG 10–SEA 38"
   },
   {
    "id": "k_87340062",
@@ -5372,5 +5374,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-14T21:11:05.024Z"
+ "updated": "2026-12-14T21:11:07.626Z"
 }
