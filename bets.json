@@ -1,6 +1,21 @@
 {
  "bets": [
   {
+   "id": "mxw2dtgtr8gk",
+   "who": "Al",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 15,
+   "matchup": "Saints @ Buccaneers",
+   "pick": "Saints",
+   "spread": "+6.5",
+   "amount": 42,
+   "payout": 40,
+   "odds": "-105",
+   "outcome": null,
+   "at": 1797784348781
+  },
+  {
    "id": "k_87358454",
    "who": "Steve",
    "book": "Computer",
@@ -5502,5 +5517,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-20T16:30:28.173Z"
+ "updated": "2026-12-20T16:32:29.772Z"
 }
