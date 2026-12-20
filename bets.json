@@ -1,6 +1,21 @@
 {
  "bets": [
   {
+   "id": "mxw2f017yumo",
+   "who": "Al",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 15,
+   "matchup": "Ravens @ Steelers",
+   "pick": "Steelers",
+   "spread": "-2.5",
+   "amount": 44,
+   "payout": 40,
+   "odds": "-110",
+   "outcome": null,
+   "at": 1797784403947
+  },
+  {
    "id": "mxw2f0lx9v0a",
    "who": "Al",
    "book": "Computer",
@@ -5532,5 +5547,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-20T16:33:25.205Z"
+ "updated": "2026-12-20T16:33:30.208Z"
 }
