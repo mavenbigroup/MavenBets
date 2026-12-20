@@ -1,6 +1,38 @@
 {
  "bets": [
   {
+   "id": "k_87466827",
+   "who": "Steve",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 15,
+   "matchup": "Giants",
+   "pick": "Giants",
+   "spread": "-2.5",
+   "amount": 275,
+   "payout": 250,
+   "odds": "-110",
+   "outcome": null,
+   "tkt": "87466827",
+   "at": 1797788700129
+  },
+  {
+   "id": "k_87466826",
+   "who": "Steve",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 15,
+   "matchup": "Panthers",
+   "pick": "Panthers",
+   "spread": "+3.5",
+   "amount": 263,
+   "payout": 250,
+   "odds": "-105",
+   "outcome": null,
+   "tkt": "87466826",
+   "at": 1797788700129
+  },
+  {
    "id": "mxw2f017yumo",
    "who": "Al",
    "book": "Computer",
@@ -5535,5 +5567,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-20T17:44:38.963Z"
+ "updated": "2026-12-20T17:45:00.442Z"
 }
