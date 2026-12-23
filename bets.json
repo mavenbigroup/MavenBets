@@ -12,9 +12,11 @@
    "amount": 275,
    "payout": 250,
    "odds": "-110",
-   "outcome": null,
+   "outcome": "W",
    "tkt": "87466827",
-   "at": 1797788700129
+   "at": 1797788700129,
+   "gameId": "NFL:401873130",
+   "final": "CLE 13–NYG 21"
   },
   {
    "id": "k_87466826",
@@ -28,9 +30,11 @@
    "amount": 263,
    "payout": 250,
    "odds": "-105",
-   "outcome": null,
+   "outcome": "W",
    "tkt": "87466826",
-   "at": 1797788700129
+   "at": 1797788700129,
+   "gameId": "NFL:401873129",
+   "final": "CIN 20–CAR 45"
   },
   {
    "id": "mxw2f017yumo",
@@ -44,8 +48,10 @@
    "amount": 44,
    "payout": 40,
    "odds": "-110",
-   "outcome": null,
-   "at": 1797784403947
+   "outcome": "L",
+   "at": 1797784403947,
+   "gameId": "NFL:401873128",
+   "final": "BAL 13–PIT 13"
   },
   {
    "id": "mxw2dtgtr8gk",
@@ -59,8 +65,10 @@
    "amount": 42,
    "payout": 40,
    "odds": "-105",
-   "outcome": null,
-   "at": 1797784348781
+   "outcome": "W",
+   "at": 1797784348781,
+   "gameId": "NFL:401873134",
+   "final": "NO 32–TB 20"
   },
   {
    "id": "k_87358454",
@@ -5567,5 +5575,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-20T17:45:00.442Z"
+ "updated": "2026-12-23T19:25:30.925Z"
 }
