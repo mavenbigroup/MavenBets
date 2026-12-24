@@ -13,9 +13,11 @@
    "amount": 173,
    "payout": 150,
    "odds": "-115",
-   "outcome": null,
+   "outcome": "L",
    "tkt": "87531698",
-   "at": 1798135117846
+   "at": 1798135117846,
+   "gameId": "NCAAF:401874412",
+   "final": "UL 31–JXST 25"
   },
   {
    "id": "k_87470613",
@@ -5683,5 +5685,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-24T17:58:38.108Z"
+ "updated": "2026-12-24T17:58:39.900Z"
 }
