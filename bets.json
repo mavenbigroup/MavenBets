@@ -1,6 +1,23 @@
 {
  "bets": [
   {
+   "id": "al_w14_pitjax_u375",
+   "who": "Al",
+   "book": "Max",
+   "lg": "NFL",
+   "week": 14,
+   "matchup": "Steelers @ Jaguars",
+   "pick": "Under",
+   "spread": "37.5",
+   "amount": 44,
+   "payout": 40,
+   "odds": "44/40",
+   "outcome": "W",
+   "manual": true,
+   "final": "9-27",
+   "at": 1798228199281
+  },
+  {
    "id": "k_87565469",
    "who": "Steve",
    "book": "Computer",
@@ -5735,5 +5752,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-25T18:38:30.960Z"
+ "updated": "2026-12-25T19:49:59.281490Z"
 }
