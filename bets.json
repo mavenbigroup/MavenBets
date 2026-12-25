@@ -1,6 +1,25 @@
 {
  "bets": [
   {
+   "id": "k_87534311",
+   "who": "Steve",
+   "book": "Computer",
+   "lg": "NCAAF",
+   "date": "2026-12-23",
+   "week": 16,
+   "matchup": "Air Force",
+   "pick": "Air Force",
+   "spread": "-9",
+   "amount": 165,
+   "payout": 150,
+   "odds": "-110",
+   "outcome": "W",
+   "manual": true,
+   "tkt": "87534311",
+   "final": "7-31",
+   "at": 1798220888585
+  },
+  {
    "id": "k_87531698",
    "who": "Steve",
    "book": "Computer",
@@ -5685,5 +5704,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-24T17:58:39.900Z"
+ "updated": "2026-12-25T17:48:08.823Z"
 }
