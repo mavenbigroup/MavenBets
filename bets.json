@@ -1,6 +1,22 @@
 {
  "bets": [
   {
+   "id": "k_87565469",
+   "who": "Steve",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 16,
+   "matchup": "Packers @ Bears",
+   "pick": "Under",
+   "spread": "47.5",
+   "amount": 330,
+   "payout": 300,
+   "odds": "-110",
+   "outcome": null,
+   "tkt": "87565469",
+   "at": 1798223910686
+  },
+  {
    "id": "my3ac8uz9nbg",
    "who": "Al",
    "book": "Computer",
@@ -5719,5 +5735,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-25T17:49:35.839Z"
+ "updated": "2026-12-25T18:38:30.960Z"
 }
