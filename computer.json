@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:58:14.410Z",
+ "updated": "2026-12-25T21:01:45.778Z",
  "book": "Computer",
  "site": "king23.ag",
  "figures": {
@@ -737,7 +737,7 @@
    "awayRot": 591,
    "date": "2026-12-25",
    "awaySpread": 1,
-   "awaySpreadOdds": -110,
+   "awaySpreadOdds": -105,
    "total": 218.5,
    "overOdds": -110,
    "awayML": 100,
@@ -745,7 +745,7 @@
    "homeRot": 592,
    "time": "5:10 PM",
    "homeSpread": -1,
-   "homeSpreadOdds": -110,
+   "homeSpreadOdds": -115,
    "underOdds": -110,
    "homeML": -120
   },
