@@ -1,6 +1,21 @@
 {
  "bets": [
   {
+   "id": "my3h521lmohg",
+   "who": "Al",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 16,
+   "matchup": "Bills @ Broncos",
+   "pick": "Bills",
+   "spread": "-3",
+   "amount": 46,
+   "payout": 40,
+   "odds": "-115",
+   "outcome": null,
+   "at": 1798232397465
+  },
+  {
    "id": "al_w14_pitjax_pit6",
    "who": "Al",
    "book": "Computer",
@@ -5769,5 +5784,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-25T19:52:06.707048Z"
+ "updated": "2026-12-25T20:59:57.801Z"
 }
