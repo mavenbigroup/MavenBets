@@ -61,9 +61,11 @@
    "amount": 330,
    "payout": 300,
    "odds": "-110",
-   "outcome": null,
+   "outcome": "W",
    "tkt": "87565469",
-   "at": 1798223910686
+   "at": 1798223910686,
+   "gameId": "NFL:401873141",
+   "final": "GB 19–CHI 21"
   },
   {
    "id": "my3ac8uz9nbg",
@@ -77,8 +79,10 @@
    "amount": 50,
    "payout": 40,
    "odds": "-125",
-   "outcome": null,
-   "at": 1798220975579
+   "outcome": "L",
+   "at": 1798220975579,
+   "gameId": "NFL:401873141",
+   "final": "GB 19–CHI 21"
   },
   {
    "id": "k_87534311",
@@ -5784,5 +5788,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-25T21:02:34.900Z"
+ "updated": "2026-12-25T21:27:50.562Z"
 }
