@@ -1,34 +1,15 @@
 {
- "updated": "2026-12-25T21:01:45.778Z",
+ "updated": "2026-12-26T00:21:54.380Z",
  "book": "Computer",
  "site": "king23.ag",
  "figures": {
-  "balance": -2505,
-  "available": 17115,
-  "atRisk": 380,
+  "balance": -2205,
+  "available": 17745,
+  "atRisk": 50,
   "lastWeek": 464,
-  "thisWeek": -148
+  "thisWeek": 152
  },
  "lines": [
-  {
-   "lg": "NFL",
-   "gid": "5778898",
-   "away": "BUF BILLS",
-   "awayRot": 105,
-   "date": "2026-12-25",
-   "awaySpread": -3,
-   "awaySpreadOdds": -115,
-   "total": 53,
-   "overOdds": -110,
-   "awayML": -175,
-   "home": "DEN BRONCOS",
-   "homeRot": 106,
-   "time": "4:30 PM",
-   "homeSpread": 3,
-   "homeSpreadOdds": -105,
-   "underOdds": -110,
-   "homeML": 150
-  },
   {
    "lg": "NFL",
    "gid": "5778900",
@@ -38,15 +19,15 @@
    "awaySpread": 4,
    "awaySpreadOdds": -105,
    "total": 38,
-   "overOdds": -110,
-   "awayML": 170,
+   "overOdds": -105,
+   "awayML": 175,
    "home": "SEA SEAHAWKS",
    "homeRot": 108,
    "time": "8:15 PM",
    "homeSpread": -4,
    "homeSpreadOdds": -115,
-   "underOdds": -110,
-   "homeML": -210
+   "underOdds": -115,
+   "homeML": -215
   },
   {
    "lg": "NFL",
@@ -58,14 +39,14 @@
    "awaySpreadOdds": -105,
    "total": 54,
    "overOdds": -110,
-   "awayML": -405,
+   "awayML": -420,
    "home": "IND COLTS",
    "homeRot": 114,
    "time": "4:30 PM",
    "homeSpread": 9,
    "homeSpreadOdds": -115,
    "underOdds": -110,
-   "homeML": 310
+   "homeML": 325
   },
   {
    "lg": "NFL",
@@ -77,14 +58,14 @@
    "awaySpreadOdds": -105,
    "total": 43,
    "overOdds": -110,
-   "awayML": 270,
+   "awayML": 275,
    "home": "MIN VIKINGS",
    "homeRot": 116,
    "time": "8:00 PM",
    "homeSpread": -7,
    "homeSpreadOdds": -115,
    "underOdds": -110,
-   "homeML": -345
+   "homeML": -355
   },
   {
    "lg": "NFL",
@@ -93,17 +74,17 @@
    "awayRot": 109,
    "date": "2026-12-27",
    "awaySpread": -3,
-   "awaySpreadOdds": -105,
-   "total": 42.5,
+   "awaySpreadOdds": -115,
+   "total": 41,
    "overOdds": -110,
-   "awayML": -160,
+   "awayML": -170,
    "home": "ATL FALCONS",
    "homeRot": 110,
    "time": "1:00 PM",
    "homeSpread": 3,
-   "homeSpreadOdds": -115,
+   "homeSpreadOdds": -105,
    "underOdds": -110,
-   "homeML": 140
+   "homeML": 145
   },
   {
    "lg": "NFL",
@@ -225,18 +206,18 @@
    "away": "SFO 49ERS",
    "awayRot": 127,
    "date": "2026-12-27",
-   "awaySpread": -3,
-   "awaySpreadOdds": -120,
+   "awaySpread": -2.5,
+   "awaySpreadOdds": -115,
    "total": 47,
    "overOdds": -110,
-   "awayML": -175,
+   "awayML": -155,
    "home": "KAN CHIEFS",
    "homeRot": 128,
    "time": "4:25 PM",
-   "homeSpread": 3,
-   "homeSpreadOdds": 100,
+   "homeSpread": 2.5,
+   "homeSpreadOdds": -105,
    "underOdds": -110,
-   "homeML": 150
+   "homeML": 135
   },
   {
    "lg": "NFL",
@@ -301,18 +282,18 @@
    "away": "JAMES MADISON",
    "awayRot": 237,
    "date": "2026-12-26",
-   "awaySpread": -5.5,
-   "awaySpreadOdds": -120,
+   "awaySpread": -6,
+   "awaySpreadOdds": -110,
    "total": 50,
    "overOdds": -110,
-   "awayML": -240,
+   "awayML": -255,
    "home": "PITTSBURGH",
    "homeRot": 238,
    "time": "2:00 PM",
-   "homeSpread": 5.5,
-   "homeSpreadOdds": 100,
+   "homeSpread": 6,
+   "homeSpreadOdds": -110,
    "underOdds": -110,
-   "homeML": 195
+   "homeML": 205
   },
   {
    "lg": "NCAAF",
@@ -358,18 +339,18 @@
    "away": "MINNESOTA",
    "awayRot": 243,
    "date": "2026-12-26",
-   "awaySpread": 3,
-   "awaySpreadOdds": 100,
+   "awaySpread": 3.5,
+   "awaySpreadOdds": -110,
    "total": 42,
    "overOdds": -110,
-   "awayML": 145,
+   "awayML": 150,
    "home": "CENTRAL FLORIDA",
    "homeRot": 244,
    "time": "7:30 PM",
-   "homeSpread": -3,
-   "homeSpreadOdds": -120,
+   "homeSpread": -3.5,
+   "homeSpreadOdds": -110,
    "underOdds": -110,
-   "homeML": -170
+   "homeML": -175
   },
   {
    "lg": "NCAAF",
@@ -732,25 +713,6 @@
   },
   {
    "lg": "NBA",
-   "gid": "5555047",
-   "away": "PHI 76ERS",
-   "awayRot": 591,
-   "date": "2026-12-25",
-   "awaySpread": 1,
-   "awaySpreadOdds": -105,
-   "total": 218.5,
-   "overOdds": -110,
-   "awayML": 100,
-   "home": "LA LAKERS",
-   "homeRot": 592,
-   "time": "5:10 PM",
-   "homeSpread": -1,
-   "homeSpreadOdds": -115,
-   "underOdds": -110,
-   "homeML": -120
-  },
-  {
-   "lg": "NBA",
    "gid": "5555048",
    "away": "OKC THUNDER",
    "awayRot": 593,
@@ -758,15 +720,15 @@
    "awaySpread": 4.5,
    "awaySpreadOdds": -110,
    "total": 223.5,
-   "overOdds": -105,
-   "awayML": 150,
+   "overOdds": -115,
+   "awayML": 155,
    "home": "MIN TIMBERWOLVES",
    "homeRot": 594,
    "time": "8:10 PM",
    "homeSpread": -4.5,
    "homeSpreadOdds": -110,
-   "underOdds": -115,
-   "homeML": -180
+   "underOdds": -105,
+   "homeML": -185
   },
   {
    "lg": "NBA",
@@ -777,14 +739,14 @@
    "awaySpread": -4.5,
    "awaySpreadOdds": -110,
    "total": 236,
-   "overOdds": -110,
-   "awayML": -190,
+   "overOdds": -105,
+   "awayML": -185,
    "home": "GS WARRIORS",
    "homeRot": 596,
    "time": "10:40 PM",
    "homeSpread": 4.5,
    "homeSpreadOdds": -110,
-   "underOdds": -110,
+   "underOdds": -115,
    "homeML": 155
   },
   {
@@ -984,17 +946,17 @@
    "awayRot": 21,
    "date": "2026-12-26",
    "awaySpread": 1.5,
-   "awaySpreadOdds": -160,
+   "awaySpreadOdds": -155,
    "total": 6.5,
    "overOdds": -110,
-   "awayML": 155,
+   "awayML": 158,
    "home": "CAL FLAMES",
    "homeRot": 22,
    "time": "10:07 PM",
    "homeSpread": -1.5,
-   "homeSpreadOdds": 140,
+   "homeSpreadOdds": 135,
    "underOdds": -110,
-   "homeML": -175
+   "homeML": -178
   }
  ],
  "open": [
@@ -1017,19 +979,23 @@
    "away": "PIT STEELERS - RSW",
    "home": "PIT STEELERS - RSW",
    "desc": "PITTSBURGH STEELERS - REGULAR SEASON WINS (TEAMS MUST PLAY 17 GAMES FOR ACTION) · [110353] TOTAL o8½+110 · (PIT STEELERS - RSW vrs PIT STEELERS - RSW)"
-  },
+  }
+ ],
+ "tickets": [
   {
    "tkt": "87565469",
    "lg": "NFL",
    "sport": "NFL",
    "date": "2026-12-25",
    "time": "01:02 PM",
+   "placed": "2026-12-25",
    "risk": 330,
    "win": 300,
-   "result": null,
+   "net": 300,
+   "result": "W",
    "type": "straight",
    "rot": 104,
-   "score": null,
+   "score": "19-21",
    "kind": "total",
    "pick": "Under",
    "spread": "47.5",
@@ -1037,9 +1003,7 @@
    "away": "GB PACKERS",
    "home": "CHI BEARS",
    "desc": "[104] TOTAL u47½-110 · (GB PACKERS vrs CHI BEARS)"
-  }
- ],
- "tickets": [
+  },
   {
    "tkt": "87534311",
    "lg": "NCAAF",
@@ -6056,6 +6020,11 @@
    "date": null,
    "what": "-2482",
    "amount": -2505
+  },
+  {
+   "date": null,
+   "what": "-23",
+   "amount": 300
   }
  ]
 }
