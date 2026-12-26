@@ -12,8 +12,10 @@
    "amount": 44,
    "payout": 40,
    "odds": "11/10",
-   "outcome": null,
-   "at": 1798232397465
+   "outcome": "W",
+   "at": 1798232397465,
+   "gameId": "NFL:401873142",
+   "final": "BUF 24–DEN 20"
   },
   {
    "id": "al_w14_pitjax_pit6",
@@ -5788,5 +5790,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-25T21:27:52.217Z"
+ "updated": "2026-12-26T01:23:03.819Z"
 }
