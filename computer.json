@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:21:54.380Z",
+ "updated": "2026-12-26T01:23:31.958Z",
  "book": "Computer",
  "site": "king23.ag",
  "figures": {
@@ -10,25 +10,6 @@
   "thisWeek": 152
  },
  "lines": [
-  {
-   "lg": "NFL",
-   "gid": "5778900",
-   "away": "LA RAMS",
-   "awayRot": 107,
-   "date": "2026-12-25",
-   "awaySpread": 4,
-   "awaySpreadOdds": -105,
-   "total": 38,
-   "overOdds": -105,
-   "awayML": 175,
-   "home": "SEA SEAHAWKS",
-   "homeRot": 108,
-   "time": "8:15 PM",
-   "homeSpread": -4,
-   "homeSpreadOdds": -115,
-   "underOdds": -115,
-   "homeML": -215
-  },
   {
    "lg": "NFL",
    "gid": "5778910",
@@ -264,17 +245,17 @@
    "awayRot": 235,
    "date": "2026-12-26",
    "awaySpread": 2.5,
-   "awaySpreadOdds": 100,
+   "awaySpreadOdds": -105,
    "total": 42.5,
    "overOdds": -110,
-   "awayML": 125,
+   "awayML": 120,
    "home": "NORTHWESTERN",
    "homeRot": 236,
    "time": "12:00 PM",
    "homeSpread": -2.5,
-   "homeSpreadOdds": -120,
+   "homeSpreadOdds": -115,
    "underOdds": -110,
-   "homeML": -145
+   "homeML": -140
   },
   {
    "lg": "NCAAF",
@@ -713,25 +694,6 @@
   },
   {
    "lg": "NBA",
-   "gid": "5555048",
-   "away": "OKC THUNDER",
-   "awayRot": 593,
-   "date": "2026-12-25",
-   "awaySpread": 4.5,
-   "awaySpreadOdds": -110,
-   "total": 223.5,
-   "overOdds": -115,
-   "awayML": 155,
-   "home": "MIN TIMBERWOLVES",
-   "homeRot": 594,
-   "time": "8:10 PM",
-   "homeSpread": -4.5,
-   "homeSpreadOdds": -110,
-   "underOdds": -105,
-   "homeML": -185
-  },
-  {
-   "lg": "NBA",
    "gid": "5555049",
    "away": "DEN NUGGETS",
    "awayRot": 595,
@@ -739,14 +701,14 @@
    "awaySpread": -4.5,
    "awaySpreadOdds": -110,
    "total": 236,
-   "overOdds": -105,
+   "overOdds": -110,
    "awayML": -185,
    "home": "GS WARRIORS",
    "homeRot": 596,
    "time": "10:40 PM",
    "homeSpread": 4.5,
    "homeSpreadOdds": -110,
-   "underOdds": -115,
+   "underOdds": -110,
    "homeML": 155
   },
   {
