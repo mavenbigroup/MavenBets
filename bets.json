@@ -1,6 +1,21 @@
 {
  "bets": [
   {
+   "who": "Al",
+   "book": "Max",
+   "lg": "NFL",
+   "week": 16,
+   "matchup": "Rams @ Seahawks",
+   "pick": "Seahawks",
+   "spread": "-3.5",
+   "amount": 44,
+   "payout": 40,
+   "odds": "44/40",
+   "id": "my3qlilbp6it0",
+   "outcome": null,
+   "at": 1798248281951
+  },
+  {
    "id": "my3h521lmohg",
    "who": "Al",
    "book": "Max",
@@ -5790,5 +5805,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-26T01:23:03.819Z"
+ "updated": "2026-12-26T01:24:42.194Z"
 }
