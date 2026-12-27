@@ -30,9 +30,11 @@
    "amount": 288,
    "payout": 250,
    "odds": "-115",
-   "outcome": null,
+   "outcome": "W",
    "tkt": "87620172",
-   "at": 1798394218781
+   "at": 1798394218781,
+   "gameId": "NFL:401873150",
+   "final": "LAC 22–MIA 20"
   },
   {
    "id": "k_87620171",
@@ -99,8 +101,10 @@
    "payout": 40,
    "odds": "11/10",
    "id": "my65hbcmc8w22",
-   "outcome": null,
-   "at": 1798394212536
+   "outcome": "W",
+   "at": 1798394212536,
+   "gameId": "NFL:401873146",
+   "final": "TB 26–ATL 9"
   },
   {
    "who": "Al",
@@ -114,8 +118,10 @@
    "payout": 40,
    "odds": "11/10",
    "id": "my65hbcmcpde1",
-   "outcome": null,
-   "at": 1798394212535
+   "outcome": "L",
+   "at": 1798394212535,
+   "gameId": "NFL:401873150",
+   "final": "LAC 22–MIA 20"
   },
   {
    "who": "Al",
@@ -129,8 +135,10 @@
    "payout": 40,
    "odds": "11/10",
    "id": "my65hbcmkvd20",
-   "outcome": null,
-   "at": 1798394212534
+   "outcome": "L",
+   "at": 1798394212534,
+   "gameId": "NFL:401873144",
+   "final": "CAR 16–PIT 6"
   },
   {
    "who": "Al",
@@ -5939,5 +5947,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-27T21:01:09.479Z"
+ "updated": "2026-12-27T21:13:13.015Z"
 }
