@@ -12,9 +12,11 @@
    "amount": 55,
    "payout": 50,
    "odds": "-110",
-   "outcome": null,
+   "outcome": "W",
    "tkt": "87620173",
-   "at": 1798394218781
+   "at": 1798394218781,
+   "gameId": "NFL:401873151",
+   "final": "NE 0–NYJ 34"
   },
   {
    "id": "k_87620172",
@@ -5937,5 +5939,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-27T17:56:59.143Z"
+ "updated": "2026-12-27T21:01:09.479Z"
 }
