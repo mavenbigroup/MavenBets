@@ -12,8 +12,10 @@
    "payout": 40,
    "odds": "44/40",
    "id": "my3qlilbp6it0",
-   "outcome": null,
-   "at": 1798248281951
+   "outcome": "W",
+   "at": 1798248281951,
+   "gameId": "NFL:401873143",
+   "final": "LAR 13–SEA 20"
   },
   {
    "id": "my3h521lmohg",
@@ -5805,5 +5807,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-26T01:24:42.194Z"
+ "updated": "2026-12-27T17:56:10.308Z"
 }
