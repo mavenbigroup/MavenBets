@@ -1,6 +1,21 @@
 {
  "bets": [
   {
+   "who": "Al",
+   "book": "Max",
+   "lg": "NFL",
+   "week": 16,
+   "matchup": "Titans @ Raiders",
+   "pick": "Raiders",
+   "spread": "-2.5",
+   "amount": 42,
+   "payout": 40,
+   "odds": "42/40",
+   "id": "my6cij58sia80",
+   "outcome": null,
+   "at": 1798406026604
+  },
+  {
    "id": "k_87620173",
    "who": "Steve",
    "book": "Computer",
@@ -5947,5 +5962,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-27T21:13:14.707Z"
+ "updated": "2026-12-27T21:13:46.994Z"
 }
