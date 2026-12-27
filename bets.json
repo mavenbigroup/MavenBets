@@ -5,6 +5,51 @@
    "book": "Max",
    "lg": "NFL",
    "week": 16,
+   "matchup": "Buccaneers @ Falcons",
+   "pick": "Buccaneers",
+   "spread": "-3.5",
+   "amount": 44,
+   "payout": 40,
+   "odds": "11/10",
+   "id": "my65hbcmc8w22",
+   "outcome": null,
+   "at": 1798394212536
+  },
+  {
+   "who": "Al",
+   "book": "Max",
+   "lg": "NFL",
+   "week": 16,
+   "matchup": "Chargers @ Dolphins",
+   "pick": "Chargers",
+   "spread": "-4.5",
+   "amount": 44,
+   "payout": 40,
+   "odds": "11/10",
+   "id": "my65hbcmcpde1",
+   "outcome": null,
+   "at": 1798394212535
+  },
+  {
+   "who": "Al",
+   "book": "Max",
+   "lg": "NFL",
+   "week": 16,
+   "matchup": "Panthers @ Steelers",
+   "pick": "Steelers",
+   "spread": "+3",
+   "amount": 44,
+   "payout": 40,
+   "odds": "11/10",
+   "id": "my65hbcmkvd20",
+   "outcome": null,
+   "at": 1798394212534
+  },
+  {
+   "who": "Al",
+   "book": "Max",
+   "lg": "NFL",
+   "week": 16,
    "matchup": "Rams @ Seahawks",
    "pick": "Seahawks",
    "spread": "-3.5",
@@ -5807,5 +5852,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-27T17:56:10.308Z"
+ "updated": "2026-12-27T17:56:52.950Z"
 }
