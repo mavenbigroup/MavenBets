@@ -12,9 +12,11 @@
    "amount": 165,
    "payout": 150,
    "odds": "-110",
-   "outcome": null,
+   "outcome": "L",
    "tkt": "87630851",
-   "at": 1798415718232
+   "at": 1798415718232,
+   "gameId": "NFL:401873153",
+   "final": "SF 9–KC 20"
   },
   {
    "id": "k_87629564",
@@ -28,9 +30,11 @@
    "amount": 263,
    "payout": 250,
    "odds": "-105",
-   "outcome": null,
+   "outcome": "L",
    "tkt": "87629564",
-   "at": 1798415718232
+   "at": 1798415718232,
+   "gameId": "NFL:401873153",
+   "final": "SF 9–KC 20"
   },
   {
    "id": "k_87629313",
@@ -6016,5 +6020,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-28T00:04:44.459Z"
+ "updated": "2026-12-28T19:11:43.671Z"
 }
