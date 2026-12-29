@@ -13,9 +13,11 @@
    "amount": 165,
    "payout": 150,
    "odds": "-110",
-   "outcome": null,
+   "outcome": "L",
    "tkt": "87643063",
-   "at": 1798506175457
+   "at": 1798506175457,
+   "gameId": "NCAAF:401874423",
+   "final": "ARMY 34–VT 18"
   },
   {
    "id": "k_87637724",
@@ -6073,5 +6075,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-29T01:02:55.816Z"
+ "updated": "2026-12-29T01:02:58.591Z"
 }
