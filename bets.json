@@ -12,8 +12,10 @@
    "payout": 40,
    "odds": "11/10",
    "id": "my807fcx20az0",
-   "outcome": null,
-   "at": 1798506285440
+   "outcome": "P",
+   "at": 1798506285440,
+   "gameId": "NFL:401873155",
+   "final": "NYG 10–DET 17"
   },
   {
    "id": "k_87643063",
@@ -6090,5 +6092,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-29T01:04:45.779Z"
+ "updated": "2026-12-29T04:23:07.490Z"
 }
