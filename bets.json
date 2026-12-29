@@ -1,6 +1,7 @@
 {
  "bets": [
   {
+   "id": "my807fcx20az0",
    "who": "Al",
    "book": "Max",
    "lg": "NFL",
@@ -8,14 +9,11 @@
    "matchup": "Giants @ Lions",
    "pick": "Lions",
    "spread": "-7",
-   "amount": 44,
+   "amount": 40,
    "payout": 40,
-   "odds": "11/10",
-   "id": "my807fcx20az0",
+   "odds": "1/1",
    "outcome": "P",
-   "at": 1798506285440,
-   "gameId": "NFL:401873155",
-   "final": "NYG 10–DET 17"
+   "at": 1798506285440
   },
   {
    "id": "k_87643063",
@@ -6092,5 +6090,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-29T04:23:07.490Z"
+ "updated": "2026-12-29T04:23:20.182Z"
 }
