@@ -1,6 +1,21 @@
 {
  "bets": [
   {
+   "who": "Al",
+   "book": "Max",
+   "lg": "NFL",
+   "week": 16,
+   "matchup": "Giants @ Lions",
+   "pick": "Lions",
+   "spread": "-7",
+   "amount": 44,
+   "payout": 40,
+   "odds": "11/10",
+   "id": "my807fcx20az0",
+   "outcome": null,
+   "at": 1798506285440
+  },
+  {
    "id": "k_87643063",
    "who": "Steve",
    "book": "Computer",
@@ -6075,5 +6090,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-29T01:02:58.591Z"
+ "updated": "2026-12-29T01:04:45.779Z"
 }
