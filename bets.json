@@ -1,6 +1,59 @@
 {
  "bets": [
   {
+   "id": "k_87643063",
+   "who": "Steve",
+   "book": "Computer",
+   "lg": "NCAAF",
+   "date": "2026-12-28",
+   "week": 16,
+   "matchup": "Army @ Virginia Tech",
+   "pick": "Under",
+   "spread": "43.5",
+   "amount": 165,
+   "payout": 150,
+   "odds": "-110",
+   "outcome": null,
+   "tkt": "87643063",
+   "at": 1798506175457
+  },
+  {
+   "id": "k_87637724",
+   "who": "Steve",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 16,
+   "matchup": "Jaguars @ Cowboys",
+   "pick": "Under",
+   "spread": "57",
+   "amount": 55,
+   "payout": 50,
+   "odds": "-110",
+   "outcome": "W",
+   "manual": true,
+   "tkt": "87637724",
+   "final": "30-24",
+   "at": 1798506175457
+  },
+  {
+   "id": "k_87638233",
+   "who": "Steve",
+   "book": "Computer",
+   "lg": "NFL",
+   "week": 16,
+   "matchup": "Jaguars @ Cowboys",
+   "pick": "Under",
+   "spread": "57",
+   "amount": 275,
+   "payout": 250,
+   "odds": "-110",
+   "outcome": "W",
+   "manual": true,
+   "tkt": "87638233",
+   "final": "30-24",
+   "at": 1798506175457
+  },
+  {
    "id": "k_87630851",
    "who": "Steve",
    "book": "Computer",
@@ -6020,5 +6073,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2026-12-28T19:11:43.671Z"
+ "updated": "2026-12-29T01:02:55.816Z"
 }
