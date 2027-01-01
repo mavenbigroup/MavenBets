@@ -547,13 +547,11 @@
    "matchup": "Packers @ Bears",
    "pick": "Bears",
    "spread": "-3",
-   "amount": 50,
+   "amount": 44,
    "payout": 40,
-   "odds": "-125",
+   "odds": "11/10",
    "outcome": "L",
-   "at": 1798220975579,
-   "gameId": "NFL:401873141",
-   "final": "GB 19–CHI 21"
+   "at": 1798220975579
   },
   {
    "id": "k_87534311",
@@ -6259,5 +6257,5 @@
    "id": "11_Max_bengals_commanders"
   }
  ],
- "updated": "2027-01-01T16:56:36.891Z"
+ "updated": "2027-01-01T17:07:39.090Z"
 }
